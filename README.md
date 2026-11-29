@@ -1,2 +1,1 @@
-My First Git Project
-Learning Git and Git and GitHub.
+I have successfully Learned Git and GitHub basics
